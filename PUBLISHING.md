@@ -63,13 +63,13 @@ The zip is only the extension. Docs, screenshots and this file do not belong in 
 
 ```bash
 cd web-extension
-zip -r ../skinhub-extension-0.2.0.zip manifest.json src icons
+zip -r ../skinhub-extension-0.3.0.zip manifest.json src icons
 ```
 
 Check the zip has `manifest.json` at the **top level**, not inside a `web-extension/` folder - that is
 the single most common rejection on a first upload.
 
-`manifest.json` must have a **higher `version` than the last upload**, every time. `0.2.0` is what is
+`manifest.json` must have a **higher `version` than the last upload**, every time. `0.3.0` is what is
 in there now.
 
 ### 3. The listing
@@ -82,15 +82,17 @@ in there now.
 | Store icon | 128x128 PNG | `icons/icon-128.png` |
 | Screenshot 1 | 1280x800 | `store/screenshot-1-viewer.png` |
 | Screenshot 2 | 1280x800 | `store/screenshot-2-button.png` |
+| Screenshot 3 | 1280x800 | `store/screenshot-3-stickers.png` |
+| Screenshot 4 | 1280x800 | `store/screenshot-4-hands.png` |
+| Screenshot 5 | 1280x800 | `store/screenshot-5-agent.png` |
 | Small promo tile | 440x280 | `store/promo-tile-440x280.png` |
 | Marquee tile | 1400x560 | not made - optional, only needed to be featured |
 
-Up to five screenshots are allowed. Two is fine; more is better if you want to show stickers, the
-agent view and the float slider.
+Five screenshots is the maximum, so replacing one means deleting one first. Upload them in order.
 
 Text fields:
 
-- **Name** comes from `manifest.json`: `SkinHub - Inspect CS2 Skins` (27 chars, limit 45).
+- **Name** comes from `manifest.json`: `SkinHub - Inspect CS2 Skins in 3D` (33 chars, limit 45).
 - **Summary** also comes from the manifest `description` (120 chars, limit 132).
 - **Detailed description** you write in the dashboard. Lift the top of `README.md` - what it does, the
   privacy paragraph, where the button appears. Lead with the privacy line; it is the differentiator.

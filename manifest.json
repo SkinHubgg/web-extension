@@ -1,8 +1,8 @@
 {
 	"manifest_version": 3,
-	"name": "SkinHub - Inspect CS2 Skins",
+	"name": "SkinHub - Inspect CS2 Skins in 3D",
 	"short_name": "SkinHub",
-	"version": "0.2.0",
+	"version": "0.3.0",
 	"description": "Adds an 'Inspect in 3D' button to Steam item pages and opens that exact CS2 skin in a 3D viewer, right on the page.",
 	"homepage_url": "https://skinhub.gg",
 	"icons": {

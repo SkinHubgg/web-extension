@@ -1,4 +1,4 @@
-# SkinHub - Inspect CS2 Skins
+# SkinHub - Inspect CS2 Skins in 3D
 
 See any CS2 skin on Steam in real 3D, without leaving the page.
 
